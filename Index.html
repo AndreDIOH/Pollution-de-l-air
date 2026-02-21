@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Surveillance Pollution de l'Air</title>
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- Leaflet -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="Index.css">
+</head>
+<body>
+
+<header>
+    <h1>🌍 Surveillance de la Pollution de l'Air</h1>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <h2>🧮 Calculateur AQI (PM2.5)</h2>
+        <input type="number" id="pm25" placeholder="Concentration PM2.5 (µg/m³)">
+        <button id="calculateBtn">Calculer</button>
+        <p class="aqi-display" id="aqiResult"></p>
+        <p id="healthAdvice"></p>
+    </div>
+
+    <div class="card">
+        <h2>📊 Évolution PM2.5 (7 jours)</h2>
+        <canvas id="pollutionChart"></canvas>
+    </div>
+
+    <div class="card">
+        <h2>🗺️ Carte des villes</h2>
+        <div id="map"></div>
+    </div>
+
+</div>
+
+<!-- JS -->
+<script src="script.js"></script>
+
+</body>
+</html>
